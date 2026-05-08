@@ -4,12 +4,12 @@
 <head>
   <meta charset="utf-8">
   <meta content="width=device-width, initial-scale=1.0" name="viewport">
-  <title>ELS - BMIS</title>
+  <title>Empower Link Solution Inc. - BMIS</title>
   <meta name="description" content="">
   <meta name="keywords" content="">
 
   <!-- Favicons -->
-  <link href="assets/img/favicon.png" rel="icon">
+  <link href="assets/img/els.png" rel="icon">
   <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
 
   <!-- Fonts -->
@@ -27,42 +27,82 @@
   <!-- Main CSS File -->
   <link href="assets/css/main.css" rel="stylesheet">
 
-  <!-- =======================================================
-  * Template Name: BizLand
-  * Template URL: https://bootstrapmade.com/bizland-bootstrap-business-template/
-  * Updated: Dec 05 2024 with Bootstrap v5.3.3
-  * Author: BootstrapMade.com
-  * License: https://bootstrapmade.com/license/
-  ======================================================== -->
 </head>
 
 <body class="index-page">
 
   <header id="header" class="header sticky-top">
 
-    <div class="topbar d-flex align-items-center bg-primary">
-      <div class="container d-flex justify-content-center justify-content-md-between">
-        <div class="contact-info d-flex align-items-center">
-          <i class="bi bi-envelope d-flex align-items-center"><a href="mailto:contact@example.com">admin@empowerlinksolution.com </a></i>
-          <i class="bi bi-phone d-flex align-items-center ms-4"><span>+639272505725</span></i>
-          <i class="bi bi-pin d-flex align-items-center ms-4"><span>+Phase 1, Dona Romna Subd., Binan, Pagsanjan</span></i>
-        </div>
-        <div class="social-links d-none d-md-flex align-items-center">
-          <a href="#" class="twitter"><i class="bi bi-twitter-x"></i></a>
-          <a href="#" class="facebook"><i class="bi bi-facebook"></i></a>
-          <a href="#" class="instagram"><i class="bi bi-instagram"></i></a>
-          <a href="#" class="linkedin"><i class="bi bi-linkedin"></i></a>
-        </div>
+<div class="topbar bg-secondary py-1">
+  <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center">
+
+    <!-- Contact Info -->
+    <div class="contact-info d-flex flex-column flex-md-row align-items-center align-items-md-center text-white text-center text-md-start">
+
+      <!-- Email -->
+      <div class="d-flex align-items-center mb-1 mb-md-0">
+        <i class="bi bi-envelope me-2"></i>
+        <a href="mailto:admin@empowerlinksolution.com" class="text-white text-break">
+          admin@empowerlinksolution.com
+        </a>
       </div>
-    </div><!-- End Top Bar -->
+
+      <!-- Phone -->
+      <div class="d-flex align-items-center mb-1 mb-md-0 ms-md-4">
+        <i class="bi bi-phone me-2"></i>
+        <span>+639272505725</span>
+      </div>
+
+    </div>
+
+    <!-- Social Links -->
+    <div class="social-links d-flex mt-2 mt-md-0">
+      <a href="#" class="text-white me-3"><i class="bi bi-twitter-x"></i></a>
+      <a href="#" class="text-white me-3"><i class="bi bi-facebook"></i></a>
+      <a href="#" class="text-white me-3"><i class="bi bi-instagram"></i></a>
+      <a href="#" class="text-white"><i class="bi bi-linkedin"></i></a>
+    </div>
+
+  </div>
+</div>
+
+<style>
+  /* Small Screen Adjustment */
+  @media (max-width: 768px) {
+
+    .contact-info {
+      flex-direction: row !important;
+      justify-content: center;
+      gap: 12px;
+      font-size: 12px;
+      flex-wrap: wrap;
+      margin-top: 5px;
+      min-height: 30px;
+    }
+
+    .contact-info i {
+      font-size: 12px;
+    }
+
+    .contact-info .ms-md-4 {
+      margin-left: 0 !important;
+    }
+
+    .contact-info a,
+    .contact-info span {
+      font-size: 12px;
+    }
+
+  }
+</style>
 
     <div class="branding d-flex align-items-center">
 
       <div class="container position-relative d-flex align-items-center justify-content-between">
         <a href="index.html" class="logo d-flex align-items-center">
           <!-- Uncomment the line below if you also wish to use an image logo -->
-          <img src="assets/img/els.png" alt="" style="min-height: 80px;">
-          <small style="font-size: 10px; color: black;">A vital step for TRANSPARENT <br> and modern GOVERNANCE</small>
+          <img src="assets/img/els.png" alt="" style="min-height: 100px;">
+          <small style="font-size: 15px; color: black;">EMPOWER LINK SOLUTION INC.</small>
         </a>
 
         <nav id="navmenu" class="navmenu">
@@ -83,6 +123,50 @@
 
     </div>
 
+    <style>
+  /* Force Header / Branding Height */
+  .header .branding {
+    height: 65px !important;
+    min-height: 65px !important;
+    padding: 0 !important;
+  }
+
+  .header .branding .container {
+    height: 65px !important;
+    min-height: 65px !important;
+  }
+
+  .header .logo img {
+    height: 70px !important;
+    min-height: unset !important;
+    width: auto;
+  }
+
+  /* Small Screen */
+  @media (max-width: 768px) {
+
+    .header .branding {
+      height: 55px !important;
+      min-height: 55px !important;
+    }
+
+    .header .branding .container {
+      height: 55px !important;
+      min-height: 55px !important;
+    }
+
+    .header .logo img {
+      height: 40px !important;
+    }
+
+    .header .logo small {
+      font-size: 7px !important;
+      line-height: 1.1;
+    }
+
+  }
+</style>
+
   </header>
 
   <main class="main">
@@ -94,7 +178,7 @@
         <div class="row gy-4">
           <div class="col-lg-6 order-2 order-lg-1 d-flex flex-column justify-content-center" data-aos="zoom-out">
             <h1 style="font-size: 40px;">Empowerlink Solution Inc.</h1>
-            <p style="font-size: 25px;">A software development company that presents a modern Barangay Management System designed to help local government units across the Philippines improve the way they serve their communities. This platform is built to simplify barangay operations, organize resident information, speed up document processing, and strengthen communication between barangay officials and citizens. By replacing manual and time-consuming procedures with a secure digital system, we help barangays become more efficient, transparent, and responsive to public needs.</p>
+            <p style="font-size: 25px;">A software development company that presents a modern <strong>Barangay Management System</strong> designed to help local government units across the Philippines improve the way they serve their communities. This platform is built to simplify barangay operations, organize resident information, speed up document processing, and strengthen communication between barangay officials and citizens. By replacing manual and time-consuming procedures with a secure digital system, we help barangays become more efficient, transparent, and responsive to public needs.</p>
             <div class="d-flex">
               <a href="#about" class="btn-get-started">Contact Us</a>
               <a href="https://www.youtube.com/watch?v=Y7f98aduVJ8" class="glightbox btn-watch-video d-flex align-items-center"><i class="bi bi-play-circle"></i><span>Watch Video</span></a>
@@ -106,6 +190,20 @@
     </section>
     <!-- /Hero Section -->
 
+<style>
+  /* Mobile and Small Screen Only */
+  @media (max-width: 768px) {
+
+    #hero h1 {
+      font-size: 26px !important;
+    }
+
+    #hero p {
+      font-size: 16px !important;
+    }
+
+  }
+</style>
    
 
         <!-- Clients Section -->
@@ -169,7 +267,7 @@
 
             <!-- LEFT: TEXT -->
             <div class="col-lg-6">
-                <h1 class="fw-bold mb-3">
+                <h1 class="fw-bold mb-3" style="color: black;">
                     Building a Modern & Transparent Barangay
                 </h1>
 
@@ -343,7 +441,6 @@
 }
 
 .section-title h3 {
-    color: #5a3d8c;
     font-size: 32px;
 }
 
@@ -593,7 +690,7 @@
         </div>
 
         <!-- LEGAL / DESCRIPTION -->
-        <div class="row mt-5">
+        <!-- <div class="row mt-5">
             <div class="col-lg-12">
                 <div class="card info-card">
                     <div class="card-body">
@@ -615,7 +712,7 @@
                     </div>
                 </div>
             </div>
-        </div>
+        </div> -->
 
     </div>
 </section>
@@ -672,7 +769,7 @@
           <div class="col-lg-3 col-md-6 d-flex align-items-stretch" data-aos="fade-up" data-aos-delay="100">
             <div class="team-member">
               <div class="member-img">
-                <img src="assets/img/team/team-1.jpg" class="img-fluid" alt="">
+                <img src="assets/img/team/abai.jpg" class="img-fluid" alt="">
                 <div class="social">
                   <a href=""><i class="bi bi-twitter-x"></i></a>
                   <a href=""><i class="bi bi-facebook"></i></a>
@@ -681,7 +778,7 @@
                 </div>
               </div>
               <div class="member-info">
-                <h4>Walter White</h4>
+                <h4>Elmo S. Sadiang-abay</h4>
                 <span>Chief Executive Officer</span>
               </div>
             </div>
@@ -690,7 +787,7 @@
           <div class="col-lg-3 col-md-6 d-flex align-items-stretch" data-aos="fade-up" data-aos-delay="200">
             <div class="team-member">
               <div class="member-img">
-                <img src="assets/img/team/team-2.jpg" class="img-fluid" alt="">
+                <img src="assets/img/team/manny.jpg" class="img-fluid" alt="">
                 <div class="social">
                   <a href=""><i class="bi bi-twitter-x"></i></a>
                   <a href=""><i class="bi bi-facebook"></i></a>
@@ -699,8 +796,8 @@
                 </div>
               </div>
               <div class="member-info">
-                <h4>Sarah Jhonson</h4>
-                <span>Product Manager</span>
+                <h4>Emmanuel U. Salazar</h4>
+                <span>CTO Chief Technology Officer</span>
               </div>
             </div>
           </div><!-- End Team Member -->
@@ -708,7 +805,7 @@
           <div class="col-lg-3 col-md-6 d-flex align-items-stretch" data-aos="fade-up" data-aos-delay="300">
             <div class="team-member">
               <div class="member-img">
-                <img src="assets/img/team/team-3.jpg" class="img-fluid" alt="">
+                <img src="assets/img/team/aries.png" class="img-fluid" alt="">
                 <div class="social">
                   <a href=""><i class="bi bi-twitter-x"></i></a>
                   <a href=""><i class="bi bi-facebook"></i></a>
@@ -717,8 +814,8 @@
                 </div>
               </div>
               <div class="member-info">
-                <h4>William Anderson</h4>
-                <span>CTO</span>
+                <h4>Aries Andres </h4>
+                <span>Software Engineer</span>
               </div>
             </div>
           </div><!-- End Team Member -->
@@ -726,7 +823,7 @@
           <div class="col-lg-3 col-md-6 d-flex align-items-stretch" data-aos="fade-up" data-aos-delay="400">
             <div class="team-member">
               <div class="member-img">
-                <img src="assets/img/team/team-4.jpg" class="img-fluid" alt="">
+                <img src="assets/img/team/glenew.jpg" class="img-fluid" alt="">
                 <div class="social">
                   <a href=""><i class="bi bi-twitter-x"></i></a>
                   <a href=""><i class="bi bi-facebook"></i></a>
@@ -735,8 +832,8 @@
                 </div>
               </div>
               <div class="member-info">
-                <h4>Amanda Jepson</h4>
-                <span>Accountant</span>
+                <h4>Glenn M. Azuelo</h4>
+                <span>Software Engineer</span>
               </div>
             </div>
           </div><!-- End Team Member -->
@@ -747,168 +844,154 @@
 
     </section><!-- /Team Section -->
 
-    <!-- Pricing Section -->
-    <section id="pricing" class="pricing section">
+ <!-- Pricing Section -->
+<section id="pricing" class="pricing section">
 
-      <!-- Section Title -->
-      <div class="container section-title" data-aos="fade-up">
-        <h2>Pricing</h2>
-        <p><span>Check our</span> <span class="description-title">Pricing</span></p>
-      </div><!-- End Section Title -->
+  <!-- Section Title -->
+  <div class="container section-title" data-aos="fade-up">
+    <h2>Pricing</h2>
+    <p><span>Check our</span> <span class="description-title">Pricing Plans</span></p>
+  </div><!-- End Section Title -->
 
-      <div class="container">
+  <div class="container">
 
-        <div class="row gy-3">
+    <div class="row gy-4 justify-content-center">
 
-          <div class="col-xl-3 col-lg-6" data-aos="fade-up" data-aos-delay="100">
-            <div class="pricing-item">
-              <h3>Free</h3>
-              <h4><sup>$</sup>0<span> / month</span></h4>
-              <ul>
-                <li>Aida dere</li>
-                <li>Nec feugiat nisl</li>
-                <li>Nulla at volutpat dola</li>
-                <li class="na">Pharetra massa</li>
-                <li class="na">Massa ultricies mi</li>
-              </ul>
-              <div class="btn-wrap">
-                <a href="#" class="btn-buy">Buy Now</a>
-              </div>
+      <!-- Small Barangay -->
+      <div class="col-xl-4 col-lg-6" data-aos="fade-up" data-aos-delay="100">
+        <div class="pricing-item">
+          <h3>Small Barangay</h3>
+          <h4><sup>₱</sup>150,000<span> / year</span></h4>
+          <ul>
+            <li>For Barangays with less than 5,000 voters</li>
+            <li>Complete System Setup</li>
+            <li>User Management</li>
+            <li>Technical Support</li>
+            <li>Annual Maintenance</li>
+          </ul>
+          <div class="btn-wrap">
+            <a href="#" class="btn-buy">Get Started</a>
+          </div>
+        </div>
+      </div><!-- End Pricing Item -->
+
+      <!-- Medium Barangay -->
+      <div class="col-xl-4 col-lg-6" data-aos="fade-up" data-aos-delay="200">
+        <div class="pricing-item featured">
+          <h3>Medium Barangay</h3>
+          <h4><sup>₱</sup>200,000<span> / year</span></h4>
+          <ul>
+            <li>For Barangays with 5,000 - 20,000 voters</li>
+            <li>Complete System Setup</li>
+            <li>Advanced Reporting</li>
+            <li>Technical Support</li>
+            <li>Annual Maintenance</li>
+          </ul>
+          <div class="btn-wrap">
+            <a href="#" class="btn-buy">Get Started</a>
+          </div>
+        </div>
+      </div><!-- End Pricing Item -->
+
+      <!-- Large Barangay -->
+      <div class="col-xl-4 col-lg-6" data-aos="fade-up" data-aos-delay="300">
+        <div class="pricing-item">
+          <span class="advanced">Recommended</span>
+          <h3>Large Barangay</h3>
+          <h4><sup>₱</sup>250,000<span> / year</span></h4>
+          <ul>
+            <li>For Barangays with more than 20,000 voters</li>
+            <li>Complete System Setup</li>
+            <li>Advanced Reporting & Analytics</li>
+            <li>Priority Technical Support</li>
+            <li>Annual Maintenance</li>
+          </ul>
+          <div class="btn-wrap">
+            <a href="#" class="btn-buy">Get Started</a>
+          </div>
+        </div>
+      </div><!-- End Pricing Item -->
+
+    </div>
+
+  </div>
+
+</section><!-- /Pricing Section -->
+
+  <!-- Faq Section -->
+<section id="faq" class="faq section light-background">
+
+  <!-- Section Title -->
+  <div class="container section-title" data-aos="fade-up">
+    <h2>F.A.Q</h2>
+    <p><span>Frequently Asked</span> <span class="description-title">Questions</span></p>
+  </div><!-- End Section Title -->
+
+  <div class="container">
+
+    <div class="row justify-content-center">
+
+      <div class="col-lg-10" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="faq-container">
+
+          <div class="faq-item faq-active">
+            <h3>What is the Barangay Management System?</h3>
+            <div class="faq-content">
+              <p>The Barangay Management System is a digital platform designed to help barangays manage residents, certificates, blotter records, clearances, reports, and other administrative services efficiently and securely.</p>
             </div>
-          </div><!-- End Pricing Item -->
+            <i class="faq-toggle bi bi-chevron-right"></i>
+          </div><!-- End Faq item-->
 
-          <div class="col-xl-3 col-lg-6" data-aos="fade-up" data-aos-delay="200">
-            <div class="pricing-item featured">
-              <h3>Business</h3>
-              <h4><sup>$</sup>19<span> / month</span></h4>
-              <ul>
-                <li>Aida dere</li>
-                <li>Nec feugiat nisl</li>
-                <li>Nulla at volutpat dola</li>
-                <li>Pharetra massa</li>
-                <li class="na">Massa ultricies mi</li>
-              </ul>
-              <div class="btn-wrap">
-                <a href="#" class="btn-buy">Buy Now</a>
-              </div>
+          <div class="faq-item">
+            <h3>Who can use the system?</h3>
+            <div class="faq-content">
+              <p>The system can be used by barangay officials, staff, secretaries, treasurers, and authorized personnel responsible for managing barangay records and services.</p>
             </div>
-          </div><!-- End Pricing Item -->
+            <i class="faq-toggle bi bi-chevron-right"></i>
+          </div><!-- End Faq item-->
 
-          <div class="col-xl-3 col-lg-6" data-aos="fade-up" data-aos-delay="400">
-            <div class="pricing-item">
-              <h3>Developer</h3>
-              <h4><sup>$</sup>29<span> / month</span></h4>
-              <ul>
-                <li>Aida dere</li>
-                <li>Nec feugiat nisl</li>
-                <li>Nulla at volutpat dola</li>
-                <li>Pharetra massa</li>
-                <li>Massa ultricies mi</li>
-              </ul>
-              <div class="btn-wrap">
-                <a href="#" class="btn-buy">Buy Now</a>
-              </div>
+          <div class="faq-item">
+            <h3>Does the system support resident profiling?</h3>
+            <div class="faq-content">
+              <p>Yes, the system includes resident profiling where barangays can store and manage resident information such as personal details, household information, voter status, and demographic records.</p>
             </div>
-          </div><!-- End Pricing Item -->
+            <i class="faq-toggle bi bi-chevron-right"></i>
+          </div><!-- End Faq item-->
 
-          <div class="col-xl-3 col-lg-6" data-aos="fade-up" data-aos-delay="400">
-            <div class="pricing-item">
-              <span class="advanced">Advanced</span>
-              <h3>Ultimate</h3>
-              <h4><sup>$</sup>49<span> / month</span></h4>
-              <ul>
-                <li>Aida dere</li>
-                <li>Nec feugiat nisl</li>
-                <li>Nulla at volutpat dola</li>
-                <li>Pharetra massa</li>
-                <li>Massa ultricies mi</li>
-              </ul>
-              <div class="btn-wrap">
-                <a href="#" class="btn-buy">Buy Now</a>
-              </div>
+          <div class="faq-item">
+            <h3>Can the system generate barangay documents?</h3>
+            <div class="faq-content">
+              <p>Yes, the system can generate documents such as barangay clearances, certificates of residency, indigency certificates, permits, and other official documents automatically.</p>
             </div>
-          </div><!-- End Pricing Item -->
+            <i class="faq-toggle bi bi-chevron-right"></i>
+          </div><!-- End Faq item-->
+
+          <div class="faq-item">
+            <h3>Is the data secure and backed up?</h3>
+            <div class="faq-content">
+              <p>Yes, the system uses secure database management and regular backups to protect barangay records and ensure data safety from loss or unauthorized access.</p>
+            </div>
+            <i class="faq-toggle bi bi-chevron-right"></i>
+          </div><!-- End Faq item-->
+
+          <div class="faq-item">
+            <h3>Do you provide technical support and system updates?</h3>
+            <div class="faq-content">
+              <p>Yes, we provide technical support, maintenance, and regular system updates to ensure the Barangay Management System remains secure, updated, and fully functional.</p>
+            </div>
+            <i class="faq-toggle bi bi-chevron-right"></i>
+          </div><!-- End Faq item-->
 
         </div>
 
-      </div>
+      </div><!-- End Faq Column-->
 
-    </section><!-- /Pricing Section -->
+    </div>
 
-    <!-- Faq Section -->
-    <section id="faq" class="faq section light-background">
+  </div>
 
-      <!-- Section Title -->
-      <div class="container section-title" data-aos="fade-up">
-        <h2>F.A.Q</h2>
-        <p><span>Frequently Asked</span> <span class="description-title">Questions</span></p>
-      </div><!-- End Section Title -->
-
-      <div class="container">
-
-        <div class="row justify-content-center">
-
-          <div class="col-lg-10" data-aos="fade-up" data-aos-delay="100">
-
-            <div class="faq-container">
-
-              <div class="faq-item faq-active">
-                <h3>Non consectetur a erat nam at lectus urna duis?</h3>
-                <div class="faq-content">
-                  <p>Feugiat pretium nibh ipsum consequat. Tempus iaculis urna id volutpat lacus laoreet non curabitur gravida. Venenatis lectus magna fringilla urna porttitor rhoncus dolor purus non.</p>
-                </div>
-                <i class="faq-toggle bi bi-chevron-right"></i>
-              </div><!-- End Faq item-->
-
-              <div class="faq-item">
-                <h3>Feugiat scelerisque varius morbi enim nunc faucibus?</h3>
-                <div class="faq-content">
-                  <p>Dolor sit amet consectetur adipiscing elit pellentesque habitant morbi. Id interdum velit laoreet id donec ultrices. Fringilla phasellus faucibus scelerisque eleifend donec pretium. Est pellentesque elit ullamcorper dignissim. Mauris ultrices eros in cursus turpis massa tincidunt dui.</p>
-                </div>
-                <i class="faq-toggle bi bi-chevron-right"></i>
-              </div><!-- End Faq item-->
-
-              <div class="faq-item">
-                <h3>Dolor sit amet consectetur adipiscing elit pellentesque?</h3>
-                <div class="faq-content">
-                  <p>Eleifend mi in nulla posuere sollicitudin aliquam ultrices sagittis orci. Faucibus pulvinar elementum integer enim. Sem nulla pharetra diam sit amet nisl suscipit. Rutrum tellus pellentesque eu tincidunt. Lectus urna duis convallis convallis tellus. Urna molestie at elementum eu facilisis sed odio morbi quis</p>
-                </div>
-                <i class="faq-toggle bi bi-chevron-right"></i>
-              </div><!-- End Faq item-->
-
-              <div class="faq-item">
-                <h3>Ac odio tempor orci dapibus. Aliquam eleifend mi in nulla?</h3>
-                <div class="faq-content">
-                  <p>Dolor sit amet consectetur adipiscing elit pellentesque habitant morbi. Id interdum velit laoreet id donec ultrices. Fringilla phasellus faucibus scelerisque eleifend donec pretium. Est pellentesque elit ullamcorper dignissim. Mauris ultrices eros in cursus turpis massa tincidunt dui.</p>
-                </div>
-                <i class="faq-toggle bi bi-chevron-right"></i>
-              </div><!-- End Faq item-->
-
-              <div class="faq-item">
-                <h3>Tempus quam pellentesque nec nam aliquam sem et tortor?</h3>
-                <div class="faq-content">
-                  <p>Molestie a iaculis at erat pellentesque adipiscing commodo. Dignissim suspendisse in est ante in. Nunc vel risus commodo viverra maecenas accumsan. Sit amet nisl suscipit adipiscing bibendum est. Purus gravida quis blandit turpis cursus in</p>
-                </div>
-                <i class="faq-toggle bi bi-chevron-right"></i>
-              </div><!-- End Faq item-->
-
-              <div class="faq-item">
-                <h3>Perspiciatis quod quo quos nulla quo illum ullam?</h3>
-                <div class="faq-content">
-                  <p>Enim ea facilis quaerat voluptas quidem et dolorem. Quis et consequatur non sed in suscipit sequi. Distinctio ipsam dolore et.</p>
-                </div>
-                <i class="faq-toggle bi bi-chevron-right"></i>
-              </div><!-- End Faq item-->
-
-            </div>
-
-          </div><!-- End Faq Column-->
-
-        </div>
-
-      </div>
-
-    </section><!-- /Faq Section -->
+</section><!-- /Faq Section -->
 
     <!-- Contact Section -->
     <section id="contact" class="contact section">
@@ -1026,7 +1109,7 @@
       © <strong>Empowerlink Solution Inc.</strong> All Rights Reserved
     </p>
     <div class="credits">
-      Designed with ❤️ for modern digital governance
+      Designed for modern digital governance
     </div>
   </div>
 
